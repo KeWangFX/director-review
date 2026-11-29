@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-11-29T14:01:00.691Z",
+  "url": "https://creates-coffee-deadline-quickly.trycloudflare.com/team/projects",
+  "publishedAt": "2026-11-29T14:06:57.841Z",
   "temporaryTransport": true
 }
