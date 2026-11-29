@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "READY",
+  "status": "OFFLINE",
   "service": "fireworks-team-gateway",
-  "url": "https://evaluated-stretch-little-facilitate.trycloudflare.com/team/projects",
-  "publishedAt": "2026-11-28T04:07:13.024Z",
+  "url": null,
+  "publishedAt": "2026-11-29T14:01:00.691Z",
   "temporaryTransport": true
 }
