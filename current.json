@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-11-30T14:34:25.702Z",
+  "url": "https://margaret-dairy-leading-relate.trycloudflare.com/team/projects",
+  "publishedAt": "2026-11-30T14:36:33.108Z",
   "temporaryTransport": true
 }
