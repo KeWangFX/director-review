@@ -30,12 +30,14 @@ URL 严格禁止用户名、密码、非默认端口、查询参数、片段、�
 
 ## 获取与失败策略
 
-1. 使用 `cache: no-store` 与时间／随机 cache-bust 获取 `https://raw.githubusercontent.com/KeWangFX/director-review/entry-state/current.json`。
-2. 仅网络、HTTP 或 JSON 读取失败时，最多在当前页面生命周期内调用一次 GitHub Contents API 备用路径。
-3. 已读取的 `NOT_READY`／无效配置不尝试寻找旧 READY 记录；直接停止跳转。
+1. 使用 `cache: no-store` 和随机查询参数向 GitHub Contents API 读取 `entry-state/current.json`。不使用按分支缓存的 raw 链接：它可能在一段时间内继续返回已经撤回的地址。
+2. 仅传输失败或 HTTP 5xx 时，向 GitHub Git References API 独立确认 `refs/heads/entry-state` 的当前提交，并读取该 SHA 固定的 raw 文件。不能确认提交、没有权限、被限流、文件消失或配置损坏时停在本页，不降级为旧地址。
+3. 读到 OFFLINE 等非 READY 状态立即停止跳转，不从其他来源寻找 READY。
 4. raw 配置最大 16 KiB；API 响应最大 64 KiB，解码后配置仍最大 16 KiB；单次请求超时 10 秒。
 5. 成功后用 `location.replace` 自动前往登录中心。`?stay=1` 显示当前发布地址／状态，不自动跳转。
-6. 失败显示重试按钮，不硬编码旧域名，不轮询，不写本地缓存。手动重试重新读取 raw，但同一次页面访问不会重复调用 API。
+6. 手动重试每次重新获取当前状态。离线时仅在标签可见时自动重试（首次 2 分钟，其后 3 分钟，最多 4 次）；其他错误不自动重试。不硬编码旧域名，不在浏览器保存状态链接。
+
+运行无网络回归测试：`node --test tests/entry.test.mjs`。
 
 仅依赖浏览器原生 Fetch、URL、TextDecoder、Intl 和 ES Modules；无 npm 安装、CDN JavaScript、分析统计或付费服务。
 
