@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "READY",
+  "status": "OFFLINE",
   "service": "fireworks-team-gateway",
-  "url": "https://did-deviant-filter-doe.trycloudflare.com/team/projects",
-  "publishedAt": "2026-12-01T15:29:39.276Z",
+  "url": null,
+  "publishedAt": "2026-12-03T05:09:35.166Z",
   "temporaryTransport": true
 }
