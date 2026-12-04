@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-12-04T01:14:36.472Z",
+  "url": "https://signatures-intake-ear-tue.trycloudflare.com/team/projects",
+  "publishedAt": "2026-12-04T01:48:53.211Z",
   "temporaryTransport": true
 }
