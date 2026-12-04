@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-12-04T04:34:14.963Z",
+  "url": "https://possibilities-brighton-guitars-inn.trycloudflare.com/team/projects",
+  "publishedAt": "2026-12-04T04:40:40.937Z",
   "temporaryTransport": true
 }
