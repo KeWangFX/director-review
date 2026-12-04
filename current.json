@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "READY",
+  "status": "OFFLINE",
   "service": "fireworks-team-gateway",
-  "url": "https://privileges-allocation-day-childrens.trycloudflare.com/team/projects",
-  "publishedAt": "2026-12-03T17:45:48.791Z",
+  "url": null,
+  "publishedAt": "2026-12-04T01:14:36.472Z",
   "temporaryTransport": true
 }
