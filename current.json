@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-12-10T16:58:54.327Z",
+  "url": "https://alliance-byte-groove-dig.trycloudflare.com/team/projects",
+  "publishedAt": "2026-12-10T17:00:19.739Z",
   "temporaryTransport": true
 }
