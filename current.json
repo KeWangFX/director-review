@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-12-10T07:59:09.265Z",
+  "url": "https://descriptions-jenny-analyst-fioricet.trycloudflare.com/team/projects",
+  "publishedAt": "2026-12-10T08:01:02.042Z",
   "temporaryTransport": true
 }
