@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "READY",
+  "status": "OFFLINE",
   "service": "fireworks-team-gateway",
-  "url": "https://assessment-occasionally-metric-rich.trycloudflare.com/team/projects",
-  "publishedAt": "2026-12-10T20:07:55.017Z",
+  "url": null,
+  "publishedAt": "2026-12-11T03:01:10.914Z",
   "temporaryTransport": true
 }
