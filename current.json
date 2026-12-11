@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-12-11T03:01:10.914Z",
+  "url": "https://chevy-relocation-bookstore-jade.trycloudflare.com/team/projects",
+  "publishedAt": "2026-12-11T03:02:40.324Z",
   "temporaryTransport": true
 }
