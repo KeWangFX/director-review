@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "READY",
+  "status": "OFFLINE",
   "service": "fireworks-team-gateway",
-  "url": "https://term-digit-real-ministers.trycloudflare.com/team/projects",
-  "publishedAt": "2026-12-11T14:51:49.536Z",
+  "url": null,
+  "publishedAt": "2026-12-12T01:44:50.501Z",
   "temporaryTransport": true
 }
