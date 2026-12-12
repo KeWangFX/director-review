@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-12-12T01:44:50.501Z",
+  "url": "https://sound-stuffed-valid-badge.trycloudflare.com/team/projects",
+  "publishedAt": "2026-12-12T01:45:36.033Z",
   "temporaryTransport": true
 }
