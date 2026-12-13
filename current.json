@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "READY",
+  "status": "OFFLINE",
   "service": "fireworks-team-gateway",
-  "url": "https://reservoir-sol-camera-specify.trycloudflare.com/team/projects",
-  "publishedAt": "2026-12-12T15:03:34.512Z",
+  "url": null,
+  "publishedAt": "2026-12-13T02:31:48.772Z",
   "temporaryTransport": true
 }
