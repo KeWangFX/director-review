@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-12-14T15:18:52.750Z",
+  "url": "https://effectiveness-virginia-mississippi-maria.trycloudflare.com/team/projects",
+  "publishedAt": "2026-12-14T16:12:53.948Z",
   "temporaryTransport": true
 }
