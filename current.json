@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "READY",
+  "status": "OFFLINE",
   "service": "fireworks-team-gateway",
-  "url": "https://aid-tiger-included-advertisers.trycloudflare.com/team/projects",
-  "publishedAt": "2026-12-13T03:49:48.667Z",
+  "url": null,
+  "publishedAt": "2026-12-14T11:16:02.379Z",
   "temporaryTransport": true
 }
