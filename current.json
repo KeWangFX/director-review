@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-12-14T11:16:02.379Z",
+  "url": "https://category-owner-solutions-kentucky.trycloudflare.com/team/projects",
+  "publishedAt": "2026-12-14T12:08:03.212Z",
   "temporaryTransport": true
 }
