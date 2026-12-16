@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "READY",
+  "status": "OFFLINE",
   "service": "fireworks-team-gateway",
-  "url": "https://salmon-plugin-stable-years.trycloudflare.com/team/projects",
-  "publishedAt": "2026-12-14T23:33:57.307Z",
+  "url": null,
+  "publishedAt": "2026-12-16T03:17:44.607Z",
   "temporaryTransport": true
 }
