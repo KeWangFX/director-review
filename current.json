@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-12-17T05:28:59.412Z",
+  "url": "https://medications-bathrooms-rely-parking.trycloudflare.com/team/projects",
+  "publishedAt": "2026-12-17T05:29:46.258Z",
   "temporaryTransport": true
 }
