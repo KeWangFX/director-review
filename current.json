@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "READY",
+  "status": "OFFLINE",
   "service": "fireworks-team-gateway",
-  "url": "https://licenses-possible-patrol-thursday.trycloudflare.com/team/projects",
-  "publishedAt": "2026-12-16T17:16:56.649Z",
+  "url": null,
+  "publishedAt": "2026-12-17T05:28:59.412Z",
   "temporaryTransport": true
 }
