@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-12-19T09:25:49.906Z",
+  "url": "https://shelter-treasury-simon-encouraged.trycloudflare.com/team/projects",
+  "publishedAt": "2026-12-19T09:27:12.753Z",
   "temporaryTransport": true
 }
