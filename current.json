@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "READY",
+  "status": "OFFLINE",
   "service": "fireworks-team-gateway",
-  "url": "https://directly-flavor-shanghai-fruit.trycloudflare.com/team/projects",
-  "publishedAt": "2026-12-18T05:24:24.533Z",
+  "url": null,
+  "publishedAt": "2026-12-19T09:25:49.906Z",
   "temporaryTransport": true
 }
