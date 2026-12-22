@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "READY",
+  "status": "OFFLINE",
   "service": "fireworks-team-gateway",
-  "url": "https://optimum-treasure-immediately-interests.trycloudflare.com/team/projects",
-  "publishedAt": "2026-12-22T09:00:18.023Z",
+  "url": null,
+  "publishedAt": "2026-12-22T15:38:10.705Z",
   "temporaryTransport": true
 }
