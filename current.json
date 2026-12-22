@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-12-22T15:38:10.705Z",
+  "url": "https://bottle-piano-registrar-defense.trycloudflare.com/team/projects",
+  "publishedAt": "2026-12-22T15:51:43.747Z",
   "temporaryTransport": true
 }
