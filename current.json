@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-12-26T14:20:43.809Z",
+  "url": "https://impressed-olympus-below-robust.trycloudflare.com/team/projects",
+  "publishedAt": "2026-12-26T14:22:15.577Z",
   "temporaryTransport": true
 }
