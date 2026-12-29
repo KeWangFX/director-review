@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-12-29T06:32:15.551Z",
+  "url": "https://floating-description-mississippi-consequence.trycloudflare.com/team/projects",
+  "publishedAt": "2026-12-29T06:35:45.216Z",
   "temporaryTransport": true
 }
