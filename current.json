@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-12-30T02:16:45.150Z",
+  "url": "https://den-jewellery-gamecube-controls.trycloudflare.com/team/projects",
+  "publishedAt": "2026-12-30T02:30:04.560Z",
   "temporaryTransport": true
 }
