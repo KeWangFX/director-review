@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-12-30T15:35:27.573Z",
+  "url": "https://likely-educated-coastal-specifically.trycloudflare.com/team/projects",
+  "publishedAt": "2026-12-30T15:46:57.107Z",
   "temporaryTransport": true
 }
