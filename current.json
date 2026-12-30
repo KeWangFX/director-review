@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2026-12-30T10:55:40.707Z",
+  "url": "https://anticipated-dancing-luis-few.trycloudflare.com/team/projects",
+  "publishedAt": "2026-12-30T11:09:18.634Z",
   "temporaryTransport": true
 }
