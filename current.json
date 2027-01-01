@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2027-01-01T14:13:31.239Z",
+  "url": "https://point-warren-roller-software.trycloudflare.com/team/projects",
+  "publishedAt": "2027-01-01T14:15:22.833Z",
   "temporaryTransport": true
 }
