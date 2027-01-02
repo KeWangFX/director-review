@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "status": "OFFLINE",
+  "status": "READY",
   "service": "fireworks-team-gateway",
-  "url": null,
-  "publishedAt": "2027-01-02T04:04:59.985Z",
+  "url": "https://closer-protein-readings-sells.trycloudflare.com/team/projects",
+  "publishedAt": "2027-01-02T04:06:33.015Z",
   "temporaryTransport": true
 }
